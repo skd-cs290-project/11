@@ -16,6 +16,7 @@ CONTROL_ID = "lllyasviel/control_v11p_sd15_canny"
 CAPTION = "a rainy daytime urban street, seen from a dashboard camera, wet road and realistic reflections"
 EDIT = "Turn this clear daytime street into a rainy daytime street"
 ADAPTER_WEIGHT = 0.8
+LORA_WEIGHT_NAME = "pytorch_lora_weights.safetensors"
 SEED = 290
 
 BASE_FILES = (
@@ -91,7 +92,7 @@ def preflight(work):
         raise RuntimeError(f"Expected PyTorch CUDA 12.1 wheel, got {torch.version.cuda!r}")
     print(f"Python {platform.python_version()} on {platform.platform()}", flush=True)
     verify_models(work)
-    lora = work / "rain_lora" / "pytorch_lora_weights.safetensors"
+    lora = work / "rain_lora" / LORA_WEIGHT_NAME
     if lora.exists():
         from safetensors import safe_open
 
@@ -157,7 +158,10 @@ def save_png(image, path):
 
 
 def load_shared_lora(pipe, work):
-    pipe.load_lora_weights(str(work / "rain_lora"), adapter_name="rain", local_files_only=True)
+    pipe.load_lora_weights(
+        str(work / "rain_lora"), weight_name=LORA_WEIGHT_NAME,
+        adapter_name="rain", local_files_only=True,
+    )
     pipe.set_adapters(["rain"], adapter_weights=[ADAPTER_WEIGHT])
 
 

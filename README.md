@@ -1,59 +1,47 @@
-# CS290U 2.2 晴天到雨天街景迁移 · 单卡小测
+# CS290U 2.2 街景晴天→雨天迁移
 
-在 BDD100K 上训练 SD 1.5 雨天 LoRA，比较 **LoRA + Canny ControlNet** 和 **同一份 LoRA + SMS**。固定输入、底座、天气提示和 LoRA 权重，判断几何布局保留与雨天外观是否能同时改善。这里比较两套完整的生成流程，基线推理用 FP16，SMS 的逐图优化按原代码使用 FP32。小测检查湿路反光、阴雨光照、车辆数量和位置、道路走向。
+本仓库记录 BDD100K 小测的实际运行代码、结果和下一步实验。目标是在形成可信雨天外观的同时，保留道路、车道、车辆及建筑结构。
 
-## 小测与正式实验
+**截至 2026-11-30 的结论：**同一份雨天 LoRA 下，LoRA + Canny ControlNet 产生更清晰、更明显的湿路面和阴雨光照，但部分图改变了道路或车辆。原图起步的 SMS 有时更接近原始布局，却经常出现雨滴状模糊，部分图仍像晴天。两张图的参数诊断尚未找到兼顾雨效、清晰度和结构的设置。以上是图像观察，尚无盲评或自动质量指标。[查看结果与图例](docs/Results_2026-11-30.zh-CN.md)。
 
-本目录提供同一雨天 LoRA 的两条独立流程。基线以晴图做 Img2Img，并加载 Canny ControlNet。SMS 同样从晴图开始，直接优化其潜变量。[正式实验方案](docs/Technical_Plan.zh-CN.md)另设从基线输出初始化的 SMS 对照、频谱消融及完整盲测。
+## 已完成和进行中
 
-## 在集群登录节点准备
+| 阶段 | Slurm 作业 | 状态 | 实际内容 |
+| --- | --- | --- | --- |
+| LoRA 训练 | 1092775 | 训练完成，首次推理在加载 LoRA 时失败 | 160 张雨天图训练 600 步，权重保留 |
+| 首次完整对照 | 1093664 | 完成，2:51:16 | 复用已训 LoRA，对 20 张晴天图各生成 Canny、SMS 和三联图 |
+| 第一次 SMS 诊断 | 1094675 | 完成，1:25:51 | 2 张图 × 3 种设置，保存优化中的阶段图 |
+| 困难样本试验 | 1095788 | 2026-11-30 13:30 开始运行，结果待核验 | 3 张困难图 × 2 种设置，其中一组测试 Canny 图接 SMS |
 
-查看集群使用手册，用 `sinfo -o '%P %G %l %a'` 查询 GRES 类型和时限，并按账户配额选择支持 **单张 A40** 的分区。
+作业状态是文档形成时的快照。当前已出图的两轮结果见[实验记录](docs/Results_2026-11-30.zh-CN.md)，研究问题、后续消融与评价标准见[更新后的技术方案](docs/Technical_Plan.zh-CN.md)。
 
-```bash
-bash setup_env.sh
-work="$PWD/runs/pilot01"
-.venv/bin/python prepare.py --hub --work "$work"
-.venv/bin/python pilot.py models --work "$work"
-```
+## 已实际运行的设置
 
-环境默认 Python 3.10，已有兼容环境可以用 `CS290_PYTHON` 指定其 Python 的绝对路径。创建环境时可用 `CS290_CREATE_PYTHON` 指定集群上实际的 Python 3.10/3.11。默认 PyTorch 2.5.1 CUDA 12.1 wheel 使用节点上的 NVIDIA 驱动。登录节点检查 wheel、库、文件、标签、尺寸。拿到卡后先实际运行 FP16 CUDA 矩阵乘法，再训练。
+- 数据：BDD100K 的 160 张白天雨天城市街道训练图和 20 张白天晴天城市街道验证图，互不重叠，统一为 768×432。
+- 底座：SD 1.5；Canny 条件模型为 lllyasviel/control_v11p_sd15_canny。模型与数据修订版本保存在运行目录。
+- LoRA：600 步训练后固定同一检查点，SHA256 为 65622c8f877aaac764bd10d758edf63b90fa885f246d2bbd7e9859733fab3f43，推理有效权重 0.8。
+- Canny 基线：DDIM 30 步、Img2Img strength 0.75、ControlNet 权重 0.8、CFG 7.0、FP16。
+- 首次 SMS：从原始晴天图的潜变量开始，500 步、图像学习率 0.1、频谱内容权重 0.0005、CFG 4.5、FP32。它和 Canny 基线是两条独立流程。
+- 第一次诊断：同一 LoRA，输入改为原文脚本的短边 512；比较原参数、学习率 0.03、内容权重 0.002。
+- 困难样本：sms_hardcase.py 一组从原图开始，降低内容权重到 0.0001；另一组从 Canny 输出初始化，以原图作内容参照，学习率 0.03、内容权重 0.002。这一组合是本项目的新试验，不是 SMS 论文的原始流程。
 
-`--hub` 从 Hugging Face BDD100K 镜像按官方 train/val 分区下载选中的图片，记录镜像提交和样本 ID。默认取 160 张雨天训练图、20 张晴天测试图，统一为 768×432。集群已有 BDD100K 时可传本地路径：
+pilot.py 已包含实际解决离线 LoRA 加载失败的 weight_name 修复。sms_diagnostic.py 和 sms_hardcase.py 记录后续两轮小试验。vendor/ 保留原方法的核心代码及来源说明。仓库只包含少量缩小的结果图，不上传 BDD100K 原图、模型权重或全部推理结果。
 
-```bash
-.venv/bin/python prepare.py --work "$work" \
-  --train-images /path/to/images/100k/train --val-images /path/to/images/100k/val \
-  --train-labels /path/to/train-labels.json --val-labels /path/to/val-labels.json
-```
+## 在集群运行原始小测
 
-本地标签接受 BDD100K 帧数组或 Scalabel 的 `frames` 对象，读取 `scene=city street`、`timeofday=daytime`、`weather=rainy/clear`。已有模型缓存可把 SD 1.5 和 Canny 的 Diffusers 目录链接到 `$work/models/sd15` 和 `$work/models/canny` 再做预检。GPU 作业完全读取本地数据和权重，依赖安装和下载在排卡前完成。
+先查看集群账户手册，并查询当时可用的分区与 GRES。2026-11-30 已验证的单卡参数为 --gres=gpu:NVIDIAA40:1。hexm 使用个人账户，critical 使用 hexm-critical 账户；配额和队列状态会变化，应以当前 Slurm 查询为准。
 
-## 一次提交
+    bash setup_env.sh
+    work="$PWD/runs/pilot01"
+    .venv/bin/python prepare.py --hub --work "$work"
+    .venv/bin/python pilot.py models --work "$work"
+    bash submit.sh --check "$work" "$PARTITION" "$ACCOUNT"
+    bash submit.sh --submit "$work" "$PARTITION" "$ACCOUNT"
 
-```bash
-# PARTITION、ACCOUNT 用当前手册和集群查到的值。默认账户可省略 ACCOUNT。
-bash submit.sh --check "$work" "$PARTITION" "$ACCOUNT"
-bash submit.sh --submit "$work" "$PARTITION" "$ACCOUNT"
-```
+--check 只做文件与 Slurm 预检。--submit 才会提交原始单 A40、6 小时作业。实际环境为 Python 3.11、PyTorch 2.5.1+cu121，GPU 节点 NVIDIA 驱动 615.71.09。作业开始先验证 CUDA，再训练或复用 LoRA，然后顺序运行两条推理流程。运行目录已有 submission/job_id 时不会重复提交。
 
-`--check` 做文件检查和 Slurm `--test-only`，只预览调度，提交需要第二条命令。正式作业请求 **1×A40、6 小时**。GRES 默认是 `NVIDIAA40`，可通过 `CS290_A40_TYPE` 填写 `sinfo` 显示的确切 A40 类型。提交记录写入 `submission/job_id`，同一运行目录有记录时会拒绝再次提交。日志在 `logs/<job-id>.log`。
+## 参考
 
-一次作业依次完成 GPU 检查、600 步雨天 LoRA、两组生成和结果检查。如提供已验证的同底座雨天 LoRA，在运行前放到 `rain_lora/pytorch_lora_weights.safetensors` 即可复用。SMS 每张图默认运行 500 次优化，重置逐图拟合的适配器和优化器，防止不同测试图之间互相影响。形成一组三联图就写盘。
-
-| 输出 | 路径 |
-|---|---|
-| GPU 检查 | `cuda.json` |
-| 雨天 LoRA 与检查点 | `rain_lora/` |
-| 独立的两组输出 | `results/baseline/` 和 `results/sms/` |
-| 源图、基线、SMS 三联图 | `results/comparison/` |
-| 数据选择和随机种子 | `data/manifest.json` |
-| 下载的模型版本 | `models/revisions.json` |
-
-运行结束时验证每个源图都对应两张结果和一张三联图。正式报告将天气真实感与几何保留分开打分，同时报告失败图和实际耗时。小测通过后再扩大规模。
-
-## 来源
-
-- [BDD100K 官方下载及标签文档](https://github.com/bdd100k/bdd100k) 与 [使用的数据镜像](https://huggingface.co/datasets/dronefreak/BDD100K)。代码包只记录数据和模型来源。
-- [SMS ICCV 2025 论文](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Balanced_Image_Stylization_with_Style_Matching_Score_ICCV_2025_paper.html) 和 [官方仓库](https://github.com/showlab/SMS)。原有优化公式保留。改动包括固定本地同一底座、接入 Diffusers LoRA、矩形潜空间尺寸和逐图复位。
-- [Diffusers 0.30.0 SD 训练脚本](https://github.com/huggingface/diffusers/blob/v0.30.0/examples/text_to_image/train_text_to_image_lora.py)。上游许可和文件版本记录在 `vendor/`。
+- [BDD100K](https://github.com/bdd100k/bdd100k) 与[使用的数据镜像](https://huggingface.co/datasets/dronefreak/BDD100K)
+- [SMS 论文](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Balanced_Image_Stylization_with_Style_Matching_Score_ICCV_2025_paper.html)与[原始代码](https://github.com/showlab/SMS)
+- [Diffusers 0.30.0 LoRA 训练脚本](https://github.com/huggingface/diffusers/blob/v0.30.0/examples/text_to_image/train_text_to_image_lora.py)
