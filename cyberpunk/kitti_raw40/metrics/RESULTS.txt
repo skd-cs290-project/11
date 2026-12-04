@@ -1,0 +1,41 @@
+KITTI Raw 40: LoRA+Canny vs selected semantic-only SMS
+
+Image generation job: 1102454
+Metric job: 1103499; Conda: cs290; GPU: NVIDIA TITAN RTX
+Metric script elapsed: 16.05 seconds (including model loading/checks)
+Peak allocated CUDA memory: 3.327 GiB
+
+All 40 source/baseline/SMS triples included. Lower content distance is better.
+SMS variant: semantic weighting enabled; spectrum regularization disabled.
+
+metric | baseline mean | SMS mean | SMS-baseline | change % | SMS lower/tie/higher
+lpips | 0.549924 | 0.552162 | +0.002238 | +0.41 | 20/0/20
+  Medians: baseline 0.547359, SMS 0.542117; paired mean-delta bootstrap 95% interval [-0.014322, +0.018712]
+cfsd | 0.662840 | 1.008940 | +0.346100 | +52.21 | 14/0/26
+  Medians: baseline 0.612261, SMS 0.805231; paired mean-delta bootstrap 95% interval [+0.180083, +0.527417]
+
+Previously identified visual examples (not removed from aggregate):
+10 2011_10_03_drive_0042: lpips baseline=0.562047, SMS=0.435276, delta=-0.126771; cfsd baseline=0.879639, SMS=0.981450, delta=+0.101811
+32 2011_09_26_drive_0117: lpips baseline=0.626576, SMS=0.646923, delta=+0.020347; cfsd baseline=0.518638, SMS=2.501913, delta=+1.983275
+
+Protocol:
+- RGB; crop identical manifest content_box from all three images to remove padding.
+- LPIPS: official StyleID wrapper; AlexNet learned LPIPS v0.1; shorter-edge Resize(512), aspect preserved, [-1,1].
+- CFSD: unmodified StyleID PatchSimi; VGG19 ImageNet V1 features[11], native cropped size, ImageNet normalization.
+- CFSD is directional KL(original self-relations || output self-relations), upstream sum/batchmean reduction.
+- Float32, TF32 disabled, batch size 1. Identical inputs checked for near-zero distances.
+- Bootstrap resamples 40 paired drive/image records 10,000 times, seed 20261204.
+- Per-image file hashes and library/weight/code versions are in protocol.json and per_image.csv.
+
+Interpretation limits:
+- These metrics assess similarity/content preservation, not cyberpunk style or overall image quality.
+- Weaker stylization can reduce content distance. Neither metric measures road spill or vehicle displacement directly.
+- This is an exploratory 40-drive evaluation, not a blinded preference study or an official paper-benchmark score.
+- Scores depend on preprocessing, native resolution, backbone and CFSD reduction; do not compare numerically against unrelated tables.
+
+Pinned official implementation:
+https://github.com/jiwoogit/StyleID/tree/d4ea655dc1f7b19e0eac9553ad087132d18bb96f/evaluation
+
+Slurm accounting: COMPLETED, exit 0:0, 2026-12-04 12:46:47 to 12:47:12 (Asia/Shanghai), elapsed 25 seconds.
+Prior attempt 1103479 failed after 70 seconds due to node-local Torch cache redirection; shared cache was then explicitly pinned.
+All 120 evaluated image hashes match local generation outputs. User queue empty after completion.

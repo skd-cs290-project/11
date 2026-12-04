@@ -1,0 +1,204 @@
+{
+  "mapping_source": "https://s3.eu-central-1.amazonaws.com/avg-kitti/devkit_object.zip",
+  "mapping_zip_sha256": "ce0b76b69c0c5f89690a0d65b7302bbbdb962a0c7e8aba6efc7050d1b04b4cf1",
+  "mapping_rule": "raw_row = train_mapping[train_rand[object_id]-1]; validated against official readme example image0",
+  "excluded": [
+    {
+      "previous_split": "train",
+      "object_image_id": "000012",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0018_sync",
+      "frame_id": "0000000198"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "000387",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0059_sync",
+      "frame_id": "0000000060"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "000855",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0056_sync",
+      "frame_id": "0000000208"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "001280",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0084_sync",
+      "frame_id": "0000000359"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "001741",
+      "date": "2011_10_03",
+      "drive_id": "2011_10_03_drive_0047_sync",
+      "frame_id": "0000000167"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "002117",
+      "date": "2011_09_28",
+      "drive_id": "2011_09_28_drive_0204_sync",
+      "frame_id": "0000000034"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "002486",
+      "date": "2011_10_03",
+      "drive_id": "2011_10_03_drive_0047_sync",
+      "frame_id": "0000000438"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "002833",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0101_sync",
+      "frame_id": "0000000245"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "003209",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0001_sync",
+      "frame_id": "0000000019"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "003660",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0036_sync",
+      "frame_id": "0000000386"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "004030",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0057_sync",
+      "frame_id": "0000000356"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "004444",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0039_sync",
+      "frame_id": "0000000204"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "004927",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0014_sync",
+      "frame_id": "0000000294"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "005481",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0093_sync",
+      "frame_id": "0000000328"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "006031",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0039_sync",
+      "frame_id": "0000000140"
+    },
+    {
+      "previous_split": "train",
+      "object_image_id": "007012",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0032_sync",
+      "frame_id": "0000000205"
+    },
+    {
+      "previous_split": "holdout",
+      "object_image_id": "000639",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0095_sync",
+      "frame_id": "0000000057"
+    },
+    {
+      "previous_split": "holdout",
+      "object_image_id": "002053",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0061_sync",
+      "frame_id": "0000000415"
+    },
+    {
+      "previous_split": "holdout",
+      "object_image_id": "004585",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0009_sync",
+      "frame_id": "0000000185"
+    },
+    {
+      "previous_split": "holdout",
+      "object_image_id": "006618",
+      "date": "2011_09_26",
+      "drive_id": "2011_09_26_drive_0039_sync",
+      "frame_id": "0000000214"
+    }
+  ],
+  "selected_drives": [
+    "2011_09_26_drive_0002_sync",
+    "2011_09_26_drive_0005_sync",
+    "2011_09_26_drive_0011_sync",
+    "2011_09_26_drive_0013_sync",
+    "2011_09_26_drive_0015_sync",
+    "2011_09_26_drive_0017_sync",
+    "2011_09_26_drive_0019_sync",
+    "2011_09_26_drive_0020_sync",
+    "2011_09_30_drive_0033_sync",
+    "2011_10_03_drive_0042_sync",
+    "2011_09_26_drive_0022_sync",
+    "2011_09_26_drive_0023_sync",
+    "2011_09_26_drive_0027_sync",
+    "2011_09_26_drive_0028_sync",
+    "2011_09_26_drive_0029_sync",
+    "2011_09_26_drive_0035_sync",
+    "2011_09_26_drive_0046_sync",
+    "2011_09_26_drive_0048_sync",
+    "2011_09_26_drive_0051_sync",
+    "2011_09_26_drive_0052_sync",
+    "2011_09_26_drive_0060_sync",
+    "2011_09_26_drive_0064_sync",
+    "2011_09_26_drive_0070_sync",
+    "2011_09_26_drive_0079_sync",
+    "2011_09_26_drive_0086_sync",
+    "2011_09_26_drive_0087_sync",
+    "2011_09_26_drive_0091_sync",
+    "2011_09_26_drive_0096_sync",
+    "2011_09_26_drive_0104_sync",
+    "2011_09_26_drive_0106_sync",
+    "2011_09_26_drive_0113_sync",
+    "2011_09_26_drive_0117_sync",
+    "2011_09_29_drive_0026_sync",
+    "2011_09_30_drive_0016_sync",
+    "2011_09_30_drive_0018_sync",
+    "2011_09_30_drive_0020_sync",
+    "2011_09_30_drive_0027_sync",
+    "2011_09_30_drive_0028_sync",
+    "2011_09_30_drive_0034_sync",
+    "2011_10_03_drive_0034_sync"
+  ],
+  "selection_rule": "Keep original ten first; append first 30 eligible driving-day archives (2011_09_26, 2011_09_30, 2011_10_03) in official downloader order; exclude all original train/holdout drives; one middle image_02 frame per drive. Availability exception at index33 recorded separately: empty-image archive0119 replaced with another official nontraining drive.",
+  "availability_replacements": [
+    {
+      "index": 33,
+      "rejected": "2011_09_26_drive_0119_sync",
+      "replacement": "2011_09_29_drive_0026_sync",
+      "reason": "Official ZIP has 54 directory/metadata entries and zero image_02/data/*.png frames; replaced before any model outputs"
+    },
+    {
+      "index": 40,
+      "rejected": "2011_09_30_drive_0072_sync",
+      "replacement": "2011_10_03_drive_0034_sync",
+      "reason": "Source-only visual QC shows indoor checkerboard calibration room, not a street; replaced before model generation"
+    }
+  ]
+}

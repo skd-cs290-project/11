@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/jiwoogit/StyleID",
+  "commit": "d4ea655dc1f7b19e0eac9553ad087132d18bb96f",
+  "source_files": {
+    "LICENSE": {
+      "local_sha256": "fc4d38ab6f4e18238cc8daa379a4ba9708d2d6662515f994044489c8be10215d"
+    },
+    "eval_artfid.py": {
+      "local_sha256": "50737c5c5880df4771882401d80fe3b1e14773fd1adce4e8829ae1b4131c1d5c"
+    },
+    "image_metrics.py": {
+      "local_sha256": "a2469d85e560f595e1ed6265da4aacb26d27ce9baca702e2b7f5f467fc2e6c4c"
+    },
+    "net.py": {
+      "local_sha256": "864dea519fd08a1650855efb7c23304c30291669c97d2669aaa30083590db54c"
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "description": "Full-resolution 2496x290 JPEG review copies of all 40 triptychs; the original lossless PNG files remain in the run archive.",
+  "images": [
+    {
+      "index": 1,
+      "scene": "2011_09_26_drive_0002",
+      "png_sha256": "3d976efb0c5eb5f0db048870c9b1a4550eeded65fc12e9258cdbdff9fa618313",
+      "review_jpeg": "comparisons/01_2011_09_26_drive_0002.jpg",
+      "review_jpeg_sha256": "ee566a1590cb28a7e3d944891ac3bb48860959e2c9aa873e348bd431ccee1fc0"
+    },
+    {
+      "index": 2,
+      "scene": "2011_09_26_drive_0005",
+      "png_sha256": "a6a2a36b6745c82d61ee988afa649e53cf2698978154c10cdb914c5b6466e8af",
+      "review_jpeg": "comparisons/02_2011_09_26_drive_0005.jpg",
+      "review_jpeg_sha256": "a93095b3794dfec1a15fc51abe5ba82bdb721b7c62121dd82420b8472a73a5fe"
+    },
+    {
+      "index": 3,
+      "scene": "2011_09_26_drive_0011",
+      "png_sha256": "d6137e5321e919f14fa76d285e2f2ccc2b5d48b8b869552853d25f2a3baabb63",
+      "review_jpeg": "comparisons/03_2011_09_26_drive_0011.jpg",
+      "review_jpeg_sha256": "624b5c1bab82e5aabb6e4f14083dc81004c366a796f7ecc7d941220ebdcc6ae2"
+    },
+    {
+      "index": 4,
+      "scene": "2011_09_26_drive_0013",
+      "png_sha256": "ef92199a4b92b2296d2c294919c80db44c0907eb886af5ac962e416ce8cee981",
+      "review_jpeg": "comparisons/04_2011_09_26_drive_0013.jpg",
+      "review_jpeg_sha256": "e8401209ccb888e457937f0b1229c0137cd48d1e5330ef431c5b9ce0aa5e4ebf"
+    },
+    {
+      "index": 5,
+      "scene": "2011_09_26_drive_0015",
+      "png_sha256": "75f592651f8ea45120a1caf32664724011b9ce0909b95bc4eb7db49edd8e7fc8",
+      "review_jpeg": "comparisons/05_2011_09_26_drive_0015.jpg",
+      "review_jpeg_sha256": "7f431c5edb2bb9377b7233f7ccf4d1bc1e1e9e5167bf450156291b4c35083f63"
+    },
+    {
+      "index": 6,
+      "scene": "2011_09_26_drive_0017",
+      "png_sha256": "4f90209d8f9e9ba2169a3c2fa801ebd69fe1223d968dbae847be380362a966a6",
+      "review_jpeg": "comparisons/06_2011_09_26_drive_0017.jpg",
+      "review_jpeg_sha256": "c62b1ac9b853a2cc39a6f5f525d50165b59571b4cebae5ad8b3dce6097caed25"
+    },
+    {
+      "index": 7,
+      "scene": "2011_09_26_drive_0019",
+      "png_sha256": "9d22eeb4c92d4965e18881e75ee973c1ce70578a635f626a71b98a059d9324de",
+      "review_jpeg": "comparisons/07_2011_09_26_drive_0019.jpg",
+      "review_jpeg_sha256": "959378e27e24288e6b7397c66009fda7c0fb801b21b6445314514e7568a9fe69"
+    },
+    {
+      "index": 8,
+      "scene": "2011_09_26_drive_0020",
+      "png_sha256": "88a9a571b498bb210a4ffeab0112e7c5060c54e7f624923fdacd0889c284513e",
+      "review_jpeg": "comparisons/08_2011_09_26_drive_0020.jpg",
+      "review_jpeg_sha256": "09ede431eeebf3cbccce0cfd45d21dc73b3c8cb8358528de13683db2d2482e5d"
+    },
+    {
+      "index": 9,
+      "scene": "2011_09_30_drive_0033",
+      "png_sha256": "624e383ccab6fdab40010cc6ef84561c61cc2e64e8566c9b96cf2d8cd321aaf5",
+      "review_jpeg": "comparisons/09_2011_09_30_drive_0033.jpg",
+      "review_jpeg_sha256": "c95bdcc77a50dae89f48ea0400c7e4711665d2354ba507f5bcbf877ceeb3af8c"
+    },
+    {
+      "index": 10,
+      "scene": "2011_10_03_drive_0042",
+      "png_sha256": "47fd284427d18694231e4e69ae5164faeb93c78a1dbded137a731855b8afbb74",
+      "review_jpeg": "comparisons/10_2011_10_03_drive_0042.jpg",
+      "review_jpeg_sha256": "8f8f0e05153cd9c4cff219eb3ddf1c7f6c2464723170c13260df7b1147aa0234"
+    },
+    {
+      "index": 11,
+      "scene": "2011_09_26_drive_0022",
+      "png_sha256": "518785819bb89af2271222cd0010610136f68f8290cae7acd93cb2476c79b482",
+      "review_jpeg": "comparisons/11_2011_09_26_drive_0022.jpg",
+      "review_jpeg_sha256": "efba1fa785a9d01c988b77667ebe4c27d2471074d1da33081861fbe9bc8aa249"
+    },
+    {
+      "index": 12,
+      "scene": "2011_09_26_drive_0023",
+      "png_sha256": "f62bde056424d9d549df87e726a60740bb021bf89e32fcb96c2be9a45c833ab9",
+      "review_jpeg": "comparisons/12_2011_09_26_drive_0023.jpg",
+      "review_jpeg_sha256": "ab62f899814d3dc57765babaf5b3c44ede4bceb78ab8c20a1ee9206f87f990fe"
+    },
+    {
+      "index": 13,
+      "scene": "2011_09_26_drive_0027",
+      "png_sha256": "d7b9940114de27d379f110bb91c8af20d2d2f48cb09878694724fcf556cff5f8",
+      "review_jpeg": "comparisons/13_2011_09_26_drive_0027.jpg",
+      "review_jpeg_sha256": "ff73490b5d2aef9b45c5d5702bce7a7b79948da83cf4d48d09248be253dd206f"
+    },
+    {
+      "index": 14,
+      "scene": "2011_09_26_drive_0028",
+      "png_sha256": "fc91326a94adc93efc1244721c06f0f7a752e00ce31eaefbc1b2383cf7001d68",
+      "review_jpeg": "comparisons/14_2011_09_26_drive_0028.jpg",
+      "review_jpeg_sha256": "3715577e5910fa05ba5726bf47eee34e86f3edc630ee3dc663c7e99b70057f04"
+    },
+    {
+      "index": 15,
+      "scene": "2011_09_26_drive_0029",
+      "png_sha256": "1513ed01c37e4f3b8340f6bd7cb4c6b0ea838342d99dda388f81925b47769491",
+      "review_jpeg": "comparisons/15_2011_09_26_drive_0029.jpg",
+      "review_jpeg_sha256": "8ec46412d6f0645ccb75b555770e6e2df20bc5bfe18d55d799bd0ea1adfe948c"
+    },
+    {
+      "index": 16,
+      "scene": "2011_09_26_drive_0035",
+      "png_sha256": "b75aeae9873349a53d97e84ddb708c757cc3b5f4576e01cf27942162a79ed423",
+      "review_jpeg": "comparisons/16_2011_09_26_drive_0035.jpg",
+      "review_jpeg_sha256": "ef5ba9584ed903fe655838d7bc60f639111ef49734739fc08394930a27c438db"
+    },
+    {
+      "index": 17,
+      "scene": "2011_09_26_drive_0046",
+      "png_sha256": "97cdcd1d63c04ebd31834bcc37ef018a3e8bd8e02fe36a3c3734cccd610990d4",
+      "review_jpeg": "comparisons/17_2011_09_26_drive_0046.jpg",
+      "review_jpeg_sha256": "9b3032ac6ae7524b62a524cf3db7df7902d3e6febaae6a4e0645c3697ec0a229"
+    },
+    {
+      "index": 18,
+      "scene": "2011_09_26_drive_0048",
+      "png_sha256": "8cce52a75798b5199a037cbbf18ad1e417280628420a5fcbd19f1e6ffbcaa810",
+      "review_jpeg": "comparisons/18_2011_09_26_drive_0048.jpg",
+      "review_jpeg_sha256": "c656d259e705e1bc10b9b9e6dae642617e8d7fcab7b1cb8b6573a5f634d5e078"
+    },
+    {
+      "index": 19,
+      "scene": "2011_09_26_drive_0051",
+      "png_sha256": "88edefc75f4edd840123c0c1868c90dfe74f0566d57c8d6624a3f38681a0cd33",
+      "review_jpeg": "comparisons/19_2011_09_26_drive_0051.jpg",
+      "review_jpeg_sha256": "6633c8f92563d4a2767febd8bd49e2a543ba95dedc9f0f8d069a66042cf2d640"
+    },
+    {
+      "index": 20,
+      "scene": "2011_09_26_drive_0052",
+      "png_sha256": "495377236cb1289385edfceed9379e53cf2233c7db07a8c05e4088628de5618d",
+      "review_jpeg": "comparisons/20_2011_09_26_drive_0052.jpg",
+      "review_jpeg_sha256": "8823417a23306ef14aabb1486f1c71dc132bf43ae085068f866cfc10e69f41b3"
+    },
+    {
+      "index": 21,
+      "scene": "2011_09_26_drive_0060",
+      "png_sha256": "b46e38e49d514429f0bc9c7314048c3af35d026e7cfff1b87be98eaabb6a70f7",
+      "review_jpeg": "comparisons/21_2011_09_26_drive_0060.jpg",
+      "review_jpeg_sha256": "da6a1bfb8ecf1ba29b25833dcf1532ece593258b432b5047af9499a51585280b"
+    },
+    {
+      "index": 22,
+      "scene": "2011_09_26_drive_0064",
+      "png_sha256": "fe196616f189711bb5eff2eac3bf23d8d2a74e58847f0f4ef666ef8b0063861b",
+      "review_jpeg": "comparisons/22_2011_09_26_drive_0064.jpg",
+      "review_jpeg_sha256": "e7bb53166407beccd87548369730e40d9ac6786f138d8ac629bbe563e38a1011"
+    },
+    {
+      "index": 23,
+      "scene": "2011_09_26_drive_0070",
+      "png_sha256": "76e2d082362dcee6b55f2a683bc9a5d4e4b5343bce17579621d588aee6d64681",
+      "review_jpeg": "comparisons/23_2011_09_26_drive_0070.jpg",
+      "review_jpeg_sha256": "0788d9416435bcb9f9fccba9cb48a7dbf4454724f8da89bba56fd1ffcaf24546"
+    },
+    {
+      "index": 24,
+      "scene": "2011_09_26_drive_0079",
+      "png_sha256": "43f0eb966130d9b203f975dc6a9ddfc09333ae584e3a52977a7edba2a494a224",
+      "review_jpeg": "comparisons/24_2011_09_26_drive_0079.jpg",
+      "review_jpeg_sha256": "b2f8837db524cc44bd7eb1c219340f79663e4d13e552a48e83cee7290c6c6abe"
+    },
+    {
+      "index": 25,
+      "scene": "2011_09_26_drive_0086",
+      "png_sha256": "3ded4a2fa0a71bc9f03107edee88ceb8d75dbd9c7c9692313364c2a3bc3ad831",
+      "review_jpeg": "comparisons/25_2011_09_26_drive_0086.jpg",
+      "review_jpeg_sha256": "e45b3052f8d2e087f7a87b7028729c544ccea38f0ee78e9494bb5e6d8405b549"
+    },
+    {
+      "index": 26,
+      "scene": "2011_09_26_drive_0087",
+      "png_sha256": "c1507baad5d12105779a5fd0677afd0513db101def0f78ebf11e693a1bfa92fc",
+      "review_jpeg": "comparisons/26_2011_09_26_drive_0087.jpg",
+      "review_jpeg_sha256": "3030a1eb025951620c48a5af9f3a1f18a5d8344ec9e333b257e82ad6c74850cf"
+    },
+    {
+      "index": 27,
+      "scene": "2011_09_26_drive_0091",
+      "png_sha256": "ba6352fa6b3440d01f16f49c991b162de5d8cb4d630beb52b26a609e3c34d676",
+      "review_jpeg": "comparisons/27_2011_09_26_drive_0091.jpg",
+      "review_jpeg_sha256": "673dccf8e8d60edbe611f666dea18633db23f5d448e5df8365507374008f04fe"
+    },
+    {
+      "index": 28,
+      "scene": "2011_09_26_drive_0096",
+      "png_sha256": "f9fc42341f11ae28ebe0acabc19928e3968757a22e23cdec34bb47afb4853a48",
+      "review_jpeg": "comparisons/28_2011_09_26_drive_0096.jpg",
+      "review_jpeg_sha256": "d06079280206a514191103514c3b0dcaa3f80863e3f15e3ca1f65108dec1035f"
+    },
+    {
+      "index": 29,
+      "scene": "2011_09_26_drive_0104",
+      "png_sha256": "a46ec2bbab4fa2bf2c7bd3a2c554fbc1388ba78b33111bb10b0b81bfcf6b3fc3",
+      "review_jpeg": "comparisons/29_2011_09_26_drive_0104.jpg",
+      "review_jpeg_sha256": "2e629268c7b5c2c80255e469f07eb4c957333dfd4370dc0572c45a432192b66e"
+    },
+    {
+      "index": 30,
+      "scene": "2011_09_26_drive_0106",
+      "png_sha256": "d109ecc320fcf8a47f89d4c51a75ffea8905c77155976fbcbfc3189f48a1c751",
+      "review_jpeg": "comparisons/30_2011_09_26_drive_0106.jpg",
+      "review_jpeg_sha256": "dadf37ead4b2bb264d859b0e59a106a9c554fd69b0e2d90666dda1349a728e47"
+    },
+    {
+      "index": 31,
+      "scene": "2011_09_26_drive_0113",
+      "png_sha256": "c35c45f9c14052d492980ed87a7bde2db14663a1e02fdc01ae96eaa7ffd11679",
+      "review_jpeg": "comparisons/31_2011_09_26_drive_0113.jpg",
+      "review_jpeg_sha256": "b0646883e493fd46a528774c355f76d6bb7d86e4c0f6ae8951f8532da1ea3607"
+    },
+    {
+      "index": 32,
+      "scene": "2011_09_26_drive_0117",
+      "png_sha256": "66e5bde402cbab0556cfb69f40c54acc5c5b15a9cf016e3060af2eb481bd2db2",
+      "review_jpeg": "comparisons/32_2011_09_26_drive_0117.jpg",
+      "review_jpeg_sha256": "58f66e25b7b03679acf295b84714982d9ecd423cb59e1d8c514c17f0b454aedd"
+    },
+    {
+      "index": 33,
+      "scene": "2011_09_29_drive_0026",
+      "png_sha256": "ddda7d427de3b955ccaf69202d1827b7fa33c04f05bab3dc603233f002675237",
+      "review_jpeg": "comparisons/33_2011_09_29_drive_0026.jpg",
+      "review_jpeg_sha256": "2bf399110fb5f6f08dca46350eb97a1d20170033f4864a927284b03027b3bc69"
+    },
+    {
+      "index": 34,
+      "scene": "2011_09_30_drive_0016",
+      "png_sha256": "a20bf2ccba3a12d6040182e97a8ed70c95e8bd0d3797ed345a131ed8a04f5e95",
+      "review_jpeg": "comparisons/34_2011_09_30_drive_0016.jpg",
+      "review_jpeg_sha256": "e1f1ba30dcff518f14913d685cbda9108a243437da91fa37bd4a654e76bdc7ab"
+    },
+    {
+      "index": 35,
+      "scene": "2011_09_30_drive_0018",
+      "png_sha256": "4b2eeb6e4d5c9332d2bc03e48e78d1103ef0650b6b4cc73f51eba037fe047af3",
+      "review_jpeg": "comparisons/35_2011_09_30_drive_0018.jpg",
+      "review_jpeg_sha256": "33f16749aa4ff3060785679e01b699724344ee8cebb225f1ca3e6f941f4b4d5f"
+    },
+    {
+      "index": 36,
+      "scene": "2011_09_30_drive_0020",
+      "png_sha256": "93446ad3c7b23cfbaf42bd8a5533e4d0270497e8d5045cce889d5563d82f29fb",
+      "review_jpeg": "comparisons/36_2011_09_30_drive_0020.jpg",
+      "review_jpeg_sha256": "422a10be24ded0779a1b523a4b187432f6c5f97824fd3d347f951f15a13ea2b3"
+    },
+    {
+      "index": 37,
+      "scene": "2011_09_30_drive_0027",
+      "png_sha256": "0711bf29495434a3cf2c739591ba509f15dd92404fb5b3c8d00923577a199e93",
+      "review_jpeg": "comparisons/37_2011_09_30_drive_0027.jpg",
+      "review_jpeg_sha256": "9c3db250eed9a1542ff454313cdfc93ea6d32a7452932ae9154c026965f52c19"
+    },
+    {
+      "index": 38,
+      "scene": "2011_09_30_drive_0028",
+      "png_sha256": "0c51a17b3121232c8255ad512bdfd171c2d4de8e00f18b6aa4a94ea0b9aa283d",
+      "review_jpeg": "comparisons/38_2011_09_30_drive_0028.jpg",
+      "review_jpeg_sha256": "32414d2e5955715a60f5f439e40cc39e0f9d65fde9af5a635806f9f7d0dc1d8d"
+    },
+    {
+      "index": 39,
+      "scene": "2011_09_30_drive_0034",
+      "png_sha256": "60a83495a11970121d31019af94fb73b281f27cebd6ea1b4a8192070e9f07269",
+      "review_jpeg": "comparisons/39_2011_09_30_drive_0034.jpg",
+      "review_jpeg_sha256": "2e6a7b3666c4b3e1d0eefb30b61e0e8e1f11f640d173e926a60680d7f6efb4ab"
+    },
+    {
+      "index": 40,
+      "scene": "2011_10_03_drive_0034",
+      "png_sha256": "3de49f65210637f4044162ecb8f7d076a81e680e636279b057cedbcc5279548b",
+      "review_jpeg": "comparisons/40_2011_10_03_drive_0034.jpg",
+      "review_jpeg_sha256": "7fb6e5daa2f589458fa70ef9e19f70497a78a89a2e8ae0602e8698d44f27a5ef"
+    }
+  ]
+}

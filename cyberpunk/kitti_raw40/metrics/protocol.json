@@ -1,0 +1,50 @@
+{
+  "input_generation_job": "1102454",
+  "metric_job": "1103499",
+  "source_results": "/public/home/fuyj2026/cs290-cyberpunk/runs/kitti-raw40-1102454",
+  "styleid_commit": "d4ea655dc1f7b19e0eac9553ad087132d18bb96f",
+  "styleid_source": "https://github.com/jiwoogit/StyleID/tree/d4ea655dc1f7b19e0eac9553ad087132d18bb96f/evaluation",
+  "classes": {
+    "lpips": "image_metrics.LPIPS: alexnet LPIPS v0.1, 2*x-1",
+    "cfsd": "image_metrics.PatchSimi: torchvision VGG19 ImageNet1K V1, features[11], KL(original relations || output relations), upstream batchmean"
+  },
+  "preprocessing": {
+    "common": "RGB; identical manifest content_box crop removes letterboxing; no center crop",
+    "lpips": "upstream Resize(512) shorter edge, bilinear PIL, preserve aspect ratio; ToTensor [0,1], wrapper to [-1,1]",
+    "cfsd": "upstream ToTensor only, native cropped resolution; ImageNet mean/std in PatchSimi"
+  },
+  "float_dtype": "float32; TF32 disabled",
+  "batch_size": 1,
+  "python": "3.11.11",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "lpips_version": "0.1.4",
+  "cuda": "12.1",
+  "gpu": "NVIDIA TITAN RTX",
+  "conda_env": "cs290",
+  "hostname": "ai-gpu28.sist-ai.internal",
+  "cpu_threads": 4,
+  "torch_hub_cache": "/public/home/fuyj2026/.cache/torch/hub",
+  "code_sha256": "09c078a964518b4a17637ac10923beef25abd40038159f3190345b804cd5c898",
+  "vendor_sha256": {
+    "eval_artfid.py": "50737c5c5880df4771882401d80fe3b1e14773fd1adce4e8829ae1b4131c1d5c",
+    "image_metrics.py": "a2469d85e560f595e1ed6265da4aacb26d27ce9baca702e2b7f5f467fc2e6c4c",
+    "net.py": "864dea519fd08a1650855efb7c23304c30291669c97d2669aaa30083590db54c"
+  },
+  "manifest_sha256": "76aa03edc1008809680eafb4ee63d62c27f501af797ddc2a2756d9a680eeeca2",
+  "limitations": [
+    "Content preservation only; neither metric assesses cyberpunk style or overall preference.",
+    "KITTI 40 exploratory evaluation, settings previously selected on other examples; not a preregistered blind test.",
+    "Scores use cropped KITTI aspect ratio/resolution; not directly comparable with paper tables on other datasets.",
+    "Selected SMS variant has semantic weighting on and spectrum regularization off."
+  ],
+  "backbone_weights_sha256": {
+    "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "vgg19-dcbb9e9d.pth": "dcbb9e9dad569fff7a846263a77324fc34978fea2bfb039c012d710e1776ae44"
+  },
+  "lpips_linear_weights_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "identity_checks": {
+    "lpips_identity": 0.0,
+    "cfsd_identity": 1.0225921869277954e-06
+  }
+}

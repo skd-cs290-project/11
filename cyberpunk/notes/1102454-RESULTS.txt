@@ -1,0 +1,49 @@
+KITTI Raw 40张对照结果 — job1102454
+
+状态：COMPLETED，ExitCode0:0，40/40全部完成。
+北京时间：2026-12-03 23:59:53—2026-12-04 01:31:19，实际1小时31分26秒。
+critical单张A40，Conda cs290，peak allocated CUDA memory5.64GB。
+原10张排队作业1102406在未启动时取消，无GPU耗时；由本次40张作业替换。
+本次结果已完整同步到本目录；没有提交下一轮作业。
+
+数据：40个不同KITTI Raw synced+rectified drive_id，各取中间image_02帧。
+官方Object Detection→Raw映射用于排除16张目标LoRA训练图及4张旧留出图所属的17个行程。
+选择在生成输出前固定；空图片归档和室内标定室两个来源问题已在data_manifest.json记录替换。
+原先10张输入保留，新增30张；不是160/40/40全部正式协议已经完成。
+清单SHA256：76aa03edc1008809680eafb4ee63d62c27f501af797ddc2a2756d9a680eeeca2。
+
+设置：同一CS290自训赛博朋克LoRA，r4/step180，权重.62，未重训目标LoRA。
+模型权重SHA256：f4de4c8f78104705885fa4d774360b3a7e2482ad70af3ebb875be8e9981e877d。
+基线：LoRA+Canny，Canny48/105、强度1.22、CFG7，DPM multistep/Karras30步、strength.75、seed348。
+SMS：原图latent起步、双分支+语意权重、频谱关闭、图像lr.04；500步计划的300步输出。
+Fake LoRA r8/alpha32/lr.001，每张重置；各图SMS seed348+index0..39。
+832x256保留原宽幅，少量黑边在两种方法中同样恢复；没有天空分割保护，无IP Adapter。
+和此前BDD768x432的画布不同，不能把两批差异完全归因于数据集。
+
+文件：
+- comparisons/：40张编号三联图，左原图、中LoRA+Canny、右SMS。
+- inputs/：各帧原图、边缘、基线、padding掩码及来源。
+- semantic_only/：阶段图、语意热图/数组、最终latent和设置。
+- overview/：每页5张的总览，最终八页路径见settings.json的overview_pages。
+- 全部40张已整理成8页PDF：
+  /Users/numbness/Documents/Codex/2026-11-27/cs290u-2-2-1-mac-ssh/output/pdf/KITTI_Raw40_1102454.pdf
+  PDF为高质量JPEG审阅副本，完整PNG用于放大和像素分析。
+文件计数核对：40基线、40SMS final、40三联图、440阶段图、400语意数组。
+
+第一轮肉眼观察（非盲评，尚无正式结构标注）：
+- 所选SMS在10号高速、22号住宅街道，以及35/37号街道等样本上，
+  比基线收住了部分大面积道路着色，同时仍有建筑/车身/路缘霓虹；可以进一步人工比较。
+- 车辆和建筑仍会重画，天空也可能变化，不能据此证明物体结构更准。
+- 02、13、14、25、32、38、40等样本中，SMS可见高对比描边、点阵、颗粒或线稿化。
+- 基线通常表面更平滑；SMS有时让道路更接近原色，但会引入额外裂纹、条带和局部涂抹。
+换到KITTI后并未自动消除这些问题，暂不能宣称整体质量优于基线。
+这些例子均来自固定40张，全册保留全部结果，未按效果删除失败样本。
+
+仅供筛查的40张平均指标（去除padding，非总体质量排名）：
+  baseline source_edge_recall_2px=.9212, RGB_MAE=43.5756, Laplacian_variance=1923.2041
+  SMS      source_edge_recall_2px=.9617, RGB_MAE=40.6353, Laplacian_variance=1699.2563
+新增描边可提高边缘召回，噪声可抬高Laplacian方差，RGB_MAE低只表示更接近原像素。
+因此上述数字不证明车道/车辆语义结构更好，也不代替风格与质量的人评。
+
+远端：/public/home/fuyj2026/cs290-cyberpunk/runs/kitti-raw40-1102454
+本地：本目录；代码和完整设置随结果保存。

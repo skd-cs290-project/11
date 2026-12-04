@@ -1,0 +1,1394 @@
+{
+  "dataset": "KITTI Raw synced+rectified",
+  "total": 40,
+  "data_manifest_sha256": "76aa03edc1008809680eafb4ee63d62c27f501af797ddc2a2756d9a680eeeca2",
+  "cases": [
+    {
+      "index": 1,
+      "scene": "2011_09_26_drive_0002",
+      "drive_id": "2011_09_26_drive_0002_sync",
+      "frame_id": "0000000038",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0002/2011_09_26_drive_0002_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0002_sync/image_02/data/0000000038.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 77,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "37766fa701dd0f81a2ca33147fede6b79a5eea1c228b707453b37e685cdff0ad",
+      "source_sha256": "1523320fe92f22fe3e3d22290d3cfdbbf02d2c4083177ea1a4dbe00c7d760e05",
+      "canny_sha256": "c551bfdf46f1b70640aa00ece8f8673703200c62befd95a88e5bdb2620ebb5cb",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0002",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0002"
+    },
+    {
+      "index": 2,
+      "scene": "2011_09_26_drive_0005",
+      "drive_id": "2011_09_26_drive_0005_sync",
+      "frame_id": "0000000077",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0005/2011_09_26_drive_0005_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000077.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 154,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "9806d9e344b227f33861b4dd2a80419ffec954f15e82782aceab2275bfdec681",
+      "source_sha256": "844374402242e8a5503f0fef90b516e3d718c5ed21290cbdb232c795164145f3",
+      "canny_sha256": "8ef68eda5b3df820811c9f8a025c4557f3da0639f4df294b5eb08ccd38c39203",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0005",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0005"
+    },
+    {
+      "index": 3,
+      "scene": "2011_09_26_drive_0011",
+      "drive_id": "2011_09_26_drive_0011_sync",
+      "frame_id": "0000000116",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0011/2011_09_26_drive_0011_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0011_sync/image_02/data/0000000116.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 233,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "9f97cda7f84695b48edfcf4413c04382138a860ed127d9c398f5612d7c4556cd",
+      "source_sha256": "fa8be230dd99c6ecfb37728e2bf4579321ec9e236e811e35c5bd4bdc3e699885",
+      "canny_sha256": "38dd57dbff1ba919e561eb1024fef99cd8a2abcbacb49e052b182b2405994f6f",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0011",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0011"
+    },
+    {
+      "index": 4,
+      "scene": "2011_09_26_drive_0013",
+      "drive_id": "2011_09_26_drive_0013_sync",
+      "frame_id": "0000000072",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0013/2011_09_26_drive_0013_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0013_sync/image_02/data/0000000072.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 144,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "c66de6c71b162c9680322437b709935dc77e3a2a48f6065476cc8c6b16c1b240",
+      "source_sha256": "ce1e3d8ed6880f8cb61029c97b1acd6e3ed0ff4f48b0f3bef8578481fc42831f",
+      "canny_sha256": "6c4a9763f4bdf91d821d3edddef855aa705d4adbb1ccbd64ac4b9c01de2db0dc",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0013",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0013"
+    },
+    {
+      "index": 5,
+      "scene": "2011_09_26_drive_0015",
+      "drive_id": "2011_09_26_drive_0015_sync",
+      "frame_id": "0000000148",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0015/2011_09_26_drive_0015_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0015_sync/image_02/data/0000000148.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 297,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "56f4e5f295b8ff1cc35032ac5ee4ba1ba0ebae23d5c1abd3f6e4fa984f6ded87",
+      "source_sha256": "eed06a243637ec68c2dce8442d758b27dd151ce2d3c82681e387db89f09f0101",
+      "canny_sha256": "4387a5c8d5ef95a8b5e80202c025ff081d9df7ab2080c9276f4c5fe5d8c40369",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0015",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0015"
+    },
+    {
+      "index": 6,
+      "scene": "2011_09_26_drive_0017",
+      "drive_id": "2011_09_26_drive_0017_sync",
+      "frame_id": "0000000057",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0017/2011_09_26_drive_0017_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0017_sync/image_02/data/0000000057.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 114,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "3f7d36e97759cbbcddb0dbc3de8743d587c32700ee619027741b27c526c7c81a",
+      "source_sha256": "08e519f80a82de98469da918c0b6fc9c93e813f64685cbfe66ed32e511488aaa",
+      "canny_sha256": "b7b47c427a3ef39326c643ea0f2360e913411f6faa4d3de03572587fb8b64253",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0017",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0017"
+    },
+    {
+      "index": 7,
+      "scene": "2011_09_26_drive_0019",
+      "drive_id": "2011_09_26_drive_0019_sync",
+      "frame_id": "0000000240",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0019/2011_09_26_drive_0019_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0019_sync/image_02/data/0000000240.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 481,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "2707edb2175591d87bc378e10e07755eb757b9860efc4b4ff32a813937021d83",
+      "source_sha256": "5133ef9398c0734fd64134737f075a3079f65631e22870a76876dbab7998c094",
+      "canny_sha256": "4e7c4459aee703026f7a232855865cccea58947c267e4d1686d6e98d3d0a1c63",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0019",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0019"
+    },
+    {
+      "index": 8,
+      "scene": "2011_09_26_drive_0020",
+      "drive_id": "2011_09_26_drive_0020_sync",
+      "frame_id": "0000000043",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0020/2011_09_26_drive_0020_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0020_sync/image_02/data/0000000043.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 86,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "ee629abdfde224165d275fa6cd868e7f9751b5ea09947faca2933994a170f013",
+      "source_sha256": "d160edee70d11413351d4ada47c2a42f9b1ef4d7531b915db549ab0fa762dad5",
+      "canny_sha256": "8108a69a9808cc4a34b8efb92880649e09730d05b5a05af25da3eba8fc64ffee",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0020",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_26_drive_0020"
+    },
+    {
+      "index": 9,
+      "scene": "2011_09_30_drive_0033",
+      "drive_id": "2011_09_30_drive_0033_sync",
+      "frame_id": "0000000797",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0033/2011_09_30_drive_0033_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0033_sync/image_02/data/0000000797.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 1594,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "d9e403a18f2821c65276a41237e6c2d41175f87acee1f0c1f663c5aed9bbce80",
+      "source_sha256": "0ad9d79d1138c1207a6a0971810c8242f100110f1fe3364d67292f90f195fccd",
+      "canny_sha256": "21ca74b2d5e39ef16070bbcbd12fc26749b5070c78fc2274822c44efb72c66d7",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0033",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_09_30_drive_0033"
+    },
+    {
+      "index": 10,
+      "scene": "2011_10_03_drive_0042",
+      "drive_id": "2011_10_03_drive_0042_sync",
+      "frame_id": "0000000585",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_10_03_drive_0042/2011_10_03_drive_0042_sync.zip",
+      "archive_member": "2011_10_03/2011_10_03_drive_0042_sync/image_02/data/0000000585.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 1170,
+      "original_size": [
+        1241,
+        376
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        254
+      ],
+      "raw_sha256": "9b14bb01e3bdd6a37eb5733f0376d3a116c5e7737532dd1bb572346af56c3980",
+      "source_sha256": "32fac5fc3f3264ef164b27ca59cfc8cddafa8ab9d45ef056028a7fd3228839af",
+      "canny_sha256": "00312ac55f103dc30645c908cf0eab93e4514716a57ce4b486f3ddde40d5be5f",
+      "padding_mask_sha256": "d188e803141746246213f0d89bb0f64354122b0592c028fb4b1587fbfdc2511c",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_10_03_drive_0042",
+      "reused_from": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw10-20261203-v1/frames/2011_10_03_drive_0042"
+    },
+    {
+      "index": 11,
+      "scene": "2011_09_26_drive_0022",
+      "drive_id": "2011_09_26_drive_0022_sync",
+      "frame_id": "0000000400",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0022/2011_09_26_drive_0022_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0022_sync/image_02/data/0000000400.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 800,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "db2573b3fb7d5d7db96d8a9ba5788dc8f51340095cef5df246699ddcd1c81817",
+      "source_sha256": "d7255611b5a538088856854db3965f9962388db06cb212a1bf9d9b1f7fa7765f",
+      "canny_sha256": "3afa2e9383c1eb580331d5cc98e202eec972c4a7f1318a2d53753ba746d83158",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0022"
+    },
+    {
+      "index": 12,
+      "scene": "2011_09_26_drive_0023",
+      "drive_id": "2011_09_26_drive_0023_sync",
+      "frame_id": "0000000237",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0023/2011_09_26_drive_0023_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0023_sync/image_02/data/0000000237.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 474,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "a2d25a6baed38f4b6d2c12006f43ffa1df46fa41c0eac800b5a7b8ea08ff5dc3",
+      "source_sha256": "4cb7dd3802c62e2e132b4f8d2fd8513919a8460b38c34eb1368b9cc7cabf3742",
+      "canny_sha256": "cc1e3d2ef68ffdbf777fd0c799597457d19507edae8bd3a22b41d291bd390154",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0023"
+    },
+    {
+      "index": 13,
+      "scene": "2011_09_26_drive_0027",
+      "drive_id": "2011_09_26_drive_0027_sync",
+      "frame_id": "0000000094",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0027/2011_09_26_drive_0027_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0027_sync/image_02/data/0000000094.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 188,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "71d8e3a7cc24ffc7516d05495edbded482b3d9d491c9a821025e30ea84a60698",
+      "source_sha256": "e4d7beee88512444a035f8a26b878ceac9273402a411f751888832999ded4d30",
+      "canny_sha256": "4ef5dc00ace478b63442c5c06d36925081fd21e78747b9a63164e6e0fbac70b6",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0027"
+    },
+    {
+      "index": 14,
+      "scene": "2011_09_26_drive_0028",
+      "drive_id": "2011_09_26_drive_0028_sync",
+      "frame_id": "0000000215",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0028/2011_09_26_drive_0028_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0028_sync/image_02/data/0000000215.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 430,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "750d70e1905ee4d0d7027502f1a7ee6936d0ee773bdb0e33f31e926f42b62a97",
+      "source_sha256": "13987ec848dd1bc34e52e684d0b31971bea38ee6bdfa22928ab4ad8ef049ee06",
+      "canny_sha256": "37c2620c54e68468bed9536ee9e95776ae6ef157c59b1bb5306cbf656e89b0ae",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0028"
+    },
+    {
+      "index": 15,
+      "scene": "2011_09_26_drive_0029",
+      "drive_id": "2011_09_26_drive_0029_sync",
+      "frame_id": "0000000215",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0029/2011_09_26_drive_0029_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0029_sync/image_02/data/0000000215.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 430,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "1705d37ba537c4debb841f34bfd1478ddf12cd316d4c96ca0e179ce4330ed477",
+      "source_sha256": "f01ce1424df470b37f40a50b3ee84395de0e3e75cf8fbad13f03bcc1949b9dda",
+      "canny_sha256": "d9606bdcc3bedd6b04f4d41e3da12e0cb1658f5ab5aa5cd1bfe73bfcf69baa63",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0029"
+    },
+    {
+      "index": 16,
+      "scene": "2011_09_26_drive_0035",
+      "drive_id": "2011_09_26_drive_0035_sync",
+      "frame_id": "0000000065",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0035/2011_09_26_drive_0035_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0035_sync/image_02/data/0000000065.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 131,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "9a69c2a002843e3af33d2aaf4c1261607fc9b38fc00105b48a69e450675b393d",
+      "source_sha256": "d9de234bf9e10b34f639f51b4824d0e9eea7a04c8e20b8ae5dcf62a7d506a6ab",
+      "canny_sha256": "3494fb8994dbf0ce61e6b010bb3396b5936e0d5830cf2ae5778c333ee287a8e0",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0035"
+    },
+    {
+      "index": 17,
+      "scene": "2011_09_26_drive_0046",
+      "drive_id": "2011_09_26_drive_0046_sync",
+      "frame_id": "0000000062",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0046/2011_09_26_drive_0046_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0046_sync/image_02/data/0000000062.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 125,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "25c1a0c083c7e744f3f8abf2de976826f4152e9cdf25e64ec5c5d7d590ff10a9",
+      "source_sha256": "360800472c0830c9bd2c702f30cbb84eab8699d82f4dcc671a3d3e89a69ef401",
+      "canny_sha256": "5567d791769cd0e0376d052d7f92113d73a98a8dbf63c7671c419932ab4e2f40",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0046"
+    },
+    {
+      "index": 18,
+      "scene": "2011_09_26_drive_0048",
+      "drive_id": "2011_09_26_drive_0048_sync",
+      "frame_id": "0000000011",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0048/2011_09_26_drive_0048_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0048_sync/image_02/data/0000000011.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 22,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "908171e1a29c203d0bcc0d4038dd95f7fe9fc95b6973f190643673b71b25caa7",
+      "source_sha256": "253838b37d2c55e52baff3fab18791b39ff28ffcecabbc3fa2ad57ae72b5a1f3",
+      "canny_sha256": "ac026124cf104edd6f521eef10772bc1f95f7855a35164acd2a424cb2307cb5c",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0048"
+    },
+    {
+      "index": 19,
+      "scene": "2011_09_26_drive_0051",
+      "drive_id": "2011_09_26_drive_0051_sync",
+      "frame_id": "0000000219",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0051/2011_09_26_drive_0051_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0051_sync/image_02/data/0000000219.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 438,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "6897060d0072659c684d0cef20ffe9f2279054a050463ff8d2e00f2450fcd43b",
+      "source_sha256": "0bcaa19e14c084115b11dbd65b38b6b8d637f9fff33f227006274c0275e90a05",
+      "canny_sha256": "e938652cb7626629ad6599ffc2cff96c6dafcecdeecf52650c063b2e934d598c",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0051"
+    },
+    {
+      "index": 20,
+      "scene": "2011_09_26_drive_0052",
+      "drive_id": "2011_09_26_drive_0052_sync",
+      "frame_id": "0000000039",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0052/2011_09_26_drive_0052_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0052_sync/image_02/data/0000000039.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 78,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "5db049a5751bdf8d65a79670e031fb9793631e704a6eaf3ea42d763e36f5116f",
+      "source_sha256": "056387701b37d9e1b3c97c60c9f9381cf9fa3dc0b9f42857792ba8d716094b99",
+      "canny_sha256": "7b4ac2d7aa8878ac6a8c3d23eba2892cecd96b962fee1899b5972fbfa4c057fb",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0052"
+    },
+    {
+      "index": 21,
+      "scene": "2011_09_26_drive_0060",
+      "drive_id": "2011_09_26_drive_0060_sync",
+      "frame_id": "0000000039",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0060/2011_09_26_drive_0060_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0060_sync/image_02/data/0000000039.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 78,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "ef6147dc529bd07c184463bc5ef02c237220451cdb4003cf6e6bb7974746ec08",
+      "source_sha256": "034041366dc838978f555e81466260c73b8345d0b3681969b4e568827566043b",
+      "canny_sha256": "240edbc8b1d5057cd53cfbbf81c419155ffe52b99edd8e5861ad6bf1411a408c",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0060"
+    },
+    {
+      "index": 22,
+      "scene": "2011_09_26_drive_0064",
+      "drive_id": "2011_09_26_drive_0064_sync",
+      "frame_id": "0000000285",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0064/2011_09_26_drive_0064_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0064_sync/image_02/data/0000000285.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 570,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "ce49b4670a0c90660ba7dba5401db8a4d8582529054fe82ca4b94bfc059f6de1",
+      "source_sha256": "a7f061dac3e562179551855aa8372150676bd72e91d39f28f1a37b8cec2a6c0f",
+      "canny_sha256": "55ad3d3db41f2342c36bdb72cbed36e4bb9da397b6399c562f6e20da12bd2316",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0064"
+    },
+    {
+      "index": 23,
+      "scene": "2011_09_26_drive_0070",
+      "drive_id": "2011_09_26_drive_0070_sync",
+      "frame_id": "0000000210",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0070/2011_09_26_drive_0070_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0070_sync/image_02/data/0000000210.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 420,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "c78bf56f8c80fe4187b09c144461ffaec89c353d8e887371c1f98ee771b75778",
+      "source_sha256": "e0b4819764dbd8ece4a5b79e9ab6f87cd9d76a09dd59a3bcc3f708a385cd6a27",
+      "canny_sha256": "729683cf37649682ffc3559409edb92004c662af57b6afece0747b479d673268",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0070"
+    },
+    {
+      "index": 24,
+      "scene": "2011_09_26_drive_0079",
+      "drive_id": "2011_09_26_drive_0079_sync",
+      "frame_id": "0000000050",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0079/2011_09_26_drive_0079_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0079_sync/image_02/data/0000000050.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 100,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "a34e01c5353554916623ab2f1ad9aaf65452168fdc26ffc22de872e6655cfa14",
+      "source_sha256": "e4579cb1273f500e209316f81748a304695f4e74c52725ba60d1379891760414",
+      "canny_sha256": "f0f1ad524078141d814b4749bed38d511a33c3df8b1ca56cc792728992307279",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0079"
+    },
+    {
+      "index": 25,
+      "scene": "2011_09_26_drive_0086",
+      "drive_id": "2011_09_26_drive_0086_sync",
+      "frame_id": "0000000353",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0086/2011_09_26_drive_0086_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0086_sync/image_02/data/0000000353.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 706,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "58a625744098ea05ef306c8273492166e1abc1fed51c03e3d750756a8f27e6d1",
+      "source_sha256": "e7a9f3308e145f9bf556af7f0a30a44d92f7dadbe52f11a43dcf3b5c69f42113",
+      "canny_sha256": "1fb7acf839a7108c5b18733a3d83536bfacef88cf562eb21745847393e3a5172",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0086"
+    },
+    {
+      "index": 26,
+      "scene": "2011_09_26_drive_0087",
+      "drive_id": "2011_09_26_drive_0087_sync",
+      "frame_id": "0000000364",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0087/2011_09_26_drive_0087_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0087_sync/image_02/data/0000000364.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 729,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "67fcee34640e9ec544eaa18782c5ef9226d9e12cfad7a5afae3d0b9c53ea7ed4",
+      "source_sha256": "c5d39b399d1830eb238187fb486ec330b921ccce66581da0e0f9be2d0edfa249",
+      "canny_sha256": "257f0a54f800ce5971a40afc71f003208f4b051b86168cafb70da9602a6bdbe0",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0087"
+    },
+    {
+      "index": 27,
+      "scene": "2011_09_26_drive_0091",
+      "drive_id": "2011_09_26_drive_0091_sync",
+      "frame_id": "0000000170",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0091/2011_09_26_drive_0091_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0091_sync/image_02/data/0000000170.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 340,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "575d59931cc0a75638cd543e9e76c02ba198ffb6a3c84b0cc1e0ade49a5eadac",
+      "source_sha256": "c476f286976bb0fcd65233be90dfe7ecab0f7da3437420e0d40d8331d4f329fb",
+      "canny_sha256": "039c53ec1fd43ce91e83348134884905d8b01fbeb3c26635f82459b0187f717a",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0091"
+    },
+    {
+      "index": 28,
+      "scene": "2011_09_26_drive_0096",
+      "drive_id": "2011_09_26_drive_0096_sync",
+      "frame_id": "0000000237",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0096/2011_09_26_drive_0096_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0096_sync/image_02/data/0000000237.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 475,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "7cc3ee04e5385d1b268eaa2ebfc69c40c4965d343289f1e41b7a0a4b9f6e2899",
+      "source_sha256": "be6b12ab80cc04b395f3f9ac09b39ebe41670f6297f62f2e07d873b5e4bfd434",
+      "canny_sha256": "26a985096a647ee715fa89fd1b7f9701120a193c02e271715c9efa54a12d8d65",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0096"
+    },
+    {
+      "index": 29,
+      "scene": "2011_09_26_drive_0104",
+      "drive_id": "2011_09_26_drive_0104_sync",
+      "frame_id": "0000000156",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0104/2011_09_26_drive_0104_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0104_sync/image_02/data/0000000156.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 312,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "f8fafe304a98b6dc0fcbfd8551554ac858b901e1187b08e30ef691a61178f3da",
+      "source_sha256": "5a796a2fae2299bf74001c940f38fc80aa4b46d2803a795495df35e42872f452",
+      "canny_sha256": "8620b353cd8170ce7dc02e300794e912c54f52e3f64762bada935cfec9f3fb78",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0104"
+    },
+    {
+      "index": 30,
+      "scene": "2011_09_26_drive_0106",
+      "drive_id": "2011_09_26_drive_0106_sync",
+      "frame_id": "0000000113",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0106/2011_09_26_drive_0106_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0106_sync/image_02/data/0000000113.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 227,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "d159849279684388e3842e8090ceac0d9a84d2a49cdc086b7c5c154d6c879a08",
+      "source_sha256": "91c30b9cd3047d098a96a4259498f40a2c9cb9cee1e2974a5ed27c825ea147a4",
+      "canny_sha256": "43fe946fa3c3179df5fc5f936a404628ca752c1fe4d3f5731035d7aee3c50a44",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0106"
+    },
+    {
+      "index": 31,
+      "scene": "2011_09_26_drive_0113",
+      "drive_id": "2011_09_26_drive_0113_sync",
+      "frame_id": "0000000043",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0113/2011_09_26_drive_0113_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0113_sync/image_02/data/0000000043.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 87,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "a06b1d6e6e9d5be7257cab3a162b1e0fbe7c15cb041ab2573dc9380e6302fbc4",
+      "source_sha256": "693485eab36874c3fc308058f7dce70b4bf6b0fc8f98eb9bc464b251d2051398",
+      "canny_sha256": "67ea221796d8ce95424fd273d978b0c052216cf1090603b4f7fe1a4db32e3dd4",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0113"
+    },
+    {
+      "index": 32,
+      "scene": "2011_09_26_drive_0117",
+      "drive_id": "2011_09_26_drive_0117_sync",
+      "frame_id": "0000000330",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_drive_0117/2011_09_26_drive_0117_sync.zip",
+      "archive_member": "2011_09_26/2011_09_26_drive_0117_sync/image_02/data/0000000330.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 660,
+      "original_size": [
+        1242,
+        375
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "06b54c8fd3d7dc3f80ae722b08fda806f5a9e86fbef8a1ceed78af1b7da9162a",
+      "source_sha256": "12d60fade6d8602186ca82d4b1fe2da2b9fb65565548940f336f182df26c6d97",
+      "canny_sha256": "4e4d3c8473857ff4b78e0341d5a932c838a93b811e3398e29a6a4b8af6cb8373",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_26_drive_0117"
+    },
+    {
+      "index": 33,
+      "scene": "2011_09_29_drive_0026",
+      "drive_id": "2011_09_29_drive_0026_sync",
+      "frame_id": "0000000079",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_29_drive_0026/2011_09_29_drive_0026_sync.zip",
+      "archive_member": "2011_09_29/2011_09_29_drive_0026_sync/image_02/data/0000000079.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 158,
+      "original_size": [
+        1238,
+        374
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "cea3b7fa176905fb0a28f6faa7d5c6fc80b3d010d185a434944f3f306fa9c1e7",
+      "source_sha256": "44ca18985c0e97b88e9433929c6a129f7fe6d00987b6115dedeb343cabc0bed2",
+      "canny_sha256": "7dfb2f21d64010d21954a143d243b50d3c511308e0a1d1a6f48cc772cac82cad",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_29_drive_0026"
+    },
+    {
+      "index": 34,
+      "scene": "2011_09_30_drive_0016",
+      "drive_id": "2011_09_30_drive_0016_sync",
+      "frame_id": "0000000139",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0016/2011_09_30_drive_0016_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0016_sync/image_02/data/0000000139.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 279,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "91a75e632656e1be22d1c288dc1ba0d37ef18c00e17f2c0e4edeb9d80a7567cf",
+      "source_sha256": "9b25e1036188243e3248094ef70a402de6a1250324a16cce899dffef32bdd823",
+      "canny_sha256": "8cfea681ff3c1add4cfec12b537e0ad6b2ea03c30c0037d6b93575cc830242b3",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0016"
+    },
+    {
+      "index": 35,
+      "scene": "2011_09_30_drive_0018",
+      "drive_id": "2011_09_30_drive_0018_sync",
+      "frame_id": "0000001381",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0018/2011_09_30_drive_0018_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0018_sync/image_02/data/0000001381.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 2762,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "d068204f6722e3d4580e460056101eec0c248158f6a8e02e6f49623e8edcf889",
+      "source_sha256": "ad4396d31983b670be1b38a1bd9abdca81bd16493a0211ca83f65fa49c00d4ac",
+      "canny_sha256": "61ac37b7be2ba0fc5425f315a967f910d22e97eb0aa8193d7431c6e668846081",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0018"
+    },
+    {
+      "index": 36,
+      "scene": "2011_09_30_drive_0020",
+      "drive_id": "2011_09_30_drive_0020_sync",
+      "frame_id": "0000000552",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0020/2011_09_30_drive_0020_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0020_sync/image_02/data/0000000552.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 1104,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "6d901631e33b29df5c79ca55688ab24311588797f5b0e477c4db472c07cb8e2b",
+      "source_sha256": "76fe453728fdeba28f9b345cfecf292144ba0ec4e7359b9a22b96bdf20f85ee6",
+      "canny_sha256": "b2fa93dce34ce36c58cd89a8a3c4a58957251f4952b13099733ab24d62fe656c",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0020"
+    },
+    {
+      "index": 37,
+      "scene": "2011_09_30_drive_0027",
+      "drive_id": "2011_09_30_drive_0027_sync",
+      "frame_id": "0000000553",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0027_sync/image_02/data/0000000553.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 1106,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "bf15988af9abac1e0f24b2a1562d7df735802b3cac3b4525703372a67f629d72",
+      "source_sha256": "7d73bd535bf6364f1c29268b63a7c81243f595323229a74d0bfd3faa8a61f21d",
+      "canny_sha256": "9ccb648a828d338e5a297ea6584ea9c2fe8767347922fc8b0bc87c4f4dcffd80",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0027"
+    },
+    {
+      "index": 38,
+      "scene": "2011_09_30_drive_0028",
+      "drive_id": "2011_09_30_drive_0028_sync",
+      "frame_id": "0000002588",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0028/2011_09_30_drive_0028_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0028_sync/image_02/data/0000002588.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 5177,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "d074167a8b022b9e73c4009c705f277ecb9f56a29482fc6a5a5efae52ce3021e",
+      "source_sha256": "8119e7fb3de3cbbae89babd11624ea84fa0a5c5e9c8956698b0235394b494f3f",
+      "canny_sha256": "2ba415fe15901f61f89c745e29513a78aa848fcaa0423d725c202d2ffc10180f",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0028"
+    },
+    {
+      "index": 39,
+      "scene": "2011_09_30_drive_0034",
+      "drive_id": "2011_09_30_drive_0034_sync",
+      "frame_id": "0000000612",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_drive_0034/2011_09_30_drive_0034_sync.zip",
+      "archive_member": "2011_09_30/2011_09_30_drive_0034_sync/image_02/data/0000000612.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 1224,
+      "original_size": [
+        1226,
+        370
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        253
+      ],
+      "raw_sha256": "2c753e9f284ea1441731fab1836648b60d8f0e1f1a417be055048535651d32eb",
+      "source_sha256": "a2b4a8f502f59c72d0aea573f045d55f2a45d08ef02dc0bf7127e1ce10639c03",
+      "canny_sha256": "83bc5602d7431add09fed809a6dab3da2ee6ff92a4c4eda6bd4cf4d1e2793845",
+      "padding_mask_sha256": "b5d85ade063d79b9de15a19d77e6bf8095f8b3f9c7e1be3b0383caefb74953ca",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_09_30_drive_0034"
+    },
+    {
+      "index": 40,
+      "scene": "2011_10_03_drive_0034",
+      "drive_id": "2011_10_03_drive_0034_sync",
+      "frame_id": "0000002331",
+      "camera": "image_02",
+      "dataset": "KITTI Raw synced+rectified",
+      "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_10_03_drive_0034/2011_10_03_drive_0034_sync.zip",
+      "archive_member": "2011_10_03/2011_10_03_drive_0034_sync/image_02/data/0000002331.png",
+      "selection": "middle color-left frame; one frame per distinct drive",
+      "total_color_frames": 4663,
+      "original_size": [
+        1241,
+        376
+      ],
+      "output_size": [
+        832,
+        256
+      ],
+      "resize": "aspect-preserving contain/LANCZOS + black padding",
+      "content_box": [
+        0,
+        2,
+        832,
+        254
+      ],
+      "raw_sha256": "32f87dcb33188f091ffa1544e8b77792620e1987cc12f68a02e08a046f015f03",
+      "source_sha256": "7e29a4c41633c34894482f363dd9ce5b3313b757640b11d57f89c3f4d2fdcdfb",
+      "canny_sha256": "ce16d9436f4a8063f017d376cf67cb5d8feb7e7ac87d6fd3dfc394a42eab5805",
+      "padding_mask_sha256": "d188e803141746246213f0d89bb0f64354122b0592c028fb4b1587fbfdc2511c",
+      "no_training_drive_overlap": true,
+      "input_path": "/public/home/fuyj2026/cs290-cyberpunk/data/kitti-raw40-20261203-v1/frames/2011_10_03_drive_0034"
+    }
+  ],
+  "trial": {
+    "name": "semantic_only",
+    "init": "source",
+    "iters": 500,
+    "stop_after": 300,
+    "lr": 0.04,
+    "lambda_dct": 0,
+    "semantic_weight": true,
+    "spectrum_regularization": false,
+    "save_heatmaps": true,
+    "extra_snapshots": [
+      250
+    ]
+  },
+  "lora": "cyberpunk/r4/step180",
+  "lora_sha256": "f4de4c8f78104705885fa4d774360b3a7e2482ad70af3ebb875be8e9981e877d",
+  "lora_weight": 0.62,
+  "canny": 1.22,
+  "cfg": 7.0,
+  "baseline_steps": 30,
+  "baseline_strength": 0.75,
+  "baseline_scheduler": "DPM-Solver multistep/Karras",
+  "positive_prompt": "cyberpunk concept painting, electric cyan and cobalt neon on surfaces, warm copper lights, vivid violet shadows, futuristic metallic materials, original forward dashcam view, fixed lane layout, existing car silhouettes and roadside sign panels",
+  "negative_prompt": "different viewpoint, warped road, new cars, pedestrians, displaced signs, collage",
+  "semantic_prompt": "cyberpunk concept painting, electric cyan and cobalt neon on surfaces, warm copper lights, vivid violet shadows, futuristic metallic materials, original forward dashcam view, fixed lane layout, existing car silhouettes and roadside sign panels",
+  "semantic_unconditional": "",
+  "ip_adapter": false,
+  "sms_scheduler": "DDIM/500",
+  "fake_rank": 8,
+  "fake_alpha": 32,
+  "fake_lr": 0.001,
+  "image_lr_schedule": "constant",
+  "size": [
+    832,
+    256
+  ],
+  "seed": 348,
+  "sky_segmentation": false,
+  "protected_region": "letterbox padding only; same two-pixel transition as prior compositor",
+  "torch_version": "2.5.1+cu121",
+  "cuda_version": "12.1",
+  "deterministic_algorithms": false,
+  "cudnn_deterministic": false,
+  "note": "Exploratory KITTI pilot; wide input canvas differs from BDD 768x432. No pure dataset-only causal claim.",
+  "completed": 40,
+  "seconds": 5465.77,
+  "cuda_peak_gb": 5.64,
+  "overview_pages": [
+    "overview/samples-01-05.jpg",
+    "overview/samples-06-10.jpg",
+    "overview/samples-11-15.jpg",
+    "overview/samples-16-20.jpg",
+    "overview/samples-21-25.jpg",
+    "overview/samples-26-30.jpg",
+    "overview/samples-31-35.jpg",
+    "overview/samples-36-40.jpg"
+  ]
+}

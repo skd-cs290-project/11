@@ -1,0 +1,26 @@
+{
+  "metric_job_id": "1103499",
+  "generation_job_id": "1102454",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "start": "2026-12-04T12:46:47+08:00",
+  "end": "2026-12-04T12:47:12+08:00",
+  "slurm_elapsed_seconds": 25,
+  "node": "ai_gpu28",
+  "partition": "critical",
+  "account": "hexm-critical",
+  "conda_env": "cs290",
+  "gpu": "NVIDIA TITAN RTX",
+  "gpu_count": 1,
+  "cpus": 4,
+  "host_memory_gib": 16,
+  "prior_failed_attempt": {
+    "job_id": "1103479",
+    "elapsed_seconds": 70,
+    "reason": "Node-local XDG_CACHE_HOME redirected Torch cache, causing a network download attempt. Fixed by pinning the prepared shared Torch hub cache.",
+    "same_job_requeue": "Rejected: requeue disabled and finished-job updates not allowed."
+  },
+  "local_validation": "All 40 CSV records and 120 image SHA256 hashes match the previously downloaded generation outputs; aggregate means and deltas match CSV.",
+  "no_images_regenerated": true,
+  "user_queue_empty_after_completion": true
+}

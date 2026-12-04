@@ -1,0 +1,87 @@
+{
+  "n": 40,
+  "lower_is_better": true,
+  "delta_definition": "SMS minus baseline",
+  "lpips": {
+    "baseline_mean": 0.5499242186546326,
+    "sms_mean": 0.5521617278456687,
+    "baseline_median": 0.5473593175411224,
+    "sms_median": 0.5421168804168701,
+    "mean_delta": 0.0022375091910362245,
+    "median_delta": -0.0036077499389648438,
+    "relative_mean_reduction_percent": -0.4068759140141376,
+    "paired_bootstrap_mean_delta_95_percentile_ci": [
+      -0.014321578238159419,
+      0.018712320998311036
+    ],
+    "bootstrap_seed": 20261204,
+    "bootstrap_resamples": 10000,
+    "sms_lower": 20,
+    "ties": 0,
+    "sms_higher": 20,
+    "tie_absolute_tolerance": 1e-06,
+    "most_reduced_indices": [
+      10,
+      22,
+      15,
+      34,
+      11
+    ],
+    "most_increased_indices": [
+      2,
+      38,
+      27,
+      40,
+      13
+    ]
+  },
+  "cfsd": {
+    "baseline_mean": 0.6628400444984436,
+    "sms_mean": 1.0089403115212918,
+    "baseline_median": 0.6122611165046692,
+    "sms_median": 0.805231362581253,
+    "mean_delta": 0.34610026702284813,
+    "median_delta": 0.12469401955604553,
+    "relative_mean_reduction_percent": -52.21474922878786,
+    "paired_bootstrap_mean_delta_95_percentile_ci": [
+      0.1800831211358309,
+      0.5274174800887704
+    ],
+    "bootstrap_seed": 20261204,
+    "bootstrap_resamples": 10000,
+    "sms_lower": 14,
+    "ties": 0,
+    "sms_higher": 26,
+    "tie_absolute_tolerance": 1e-06,
+    "most_reduced_indices": [
+      37,
+      15,
+      1,
+      39,
+      16
+    ],
+    "most_increased_indices": [
+      32,
+      13,
+      25,
+      23,
+      27
+    ]
+  },
+  "both_metrics_sms_lower_indices": [
+    1,
+    15,
+    16,
+    17,
+    22,
+    24,
+    29,
+    33,
+    36,
+    37,
+    39
+  ],
+  "elapsed_seconds": 16.052354335784912,
+  "peak_cuda_allocated_gb": 3.326936721801758,
+  "protocol_file": "protocol.json"
+}
